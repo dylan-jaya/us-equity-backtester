@@ -1,0 +1,22 @@
+[project]
+name = "qbt"
+version = "0.1.0"
+description = "A small, honest vectorized backtester for US stocks and ETFs"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "yfinance>=0.2.40",
+    "pyarrow>=14",
+    "statsmodels>=0.14",
+    "plotly>=5.18",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["qbt", "qbt.strategies"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
