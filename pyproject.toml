@@ -1,7 +1,7 @@
 [project]
 name = "qbt"
 version = "0.1.0"
-description = "A small, honest vectorized backtester for US stocks and ETFs"
+description = "A small, honest vectorized backtester for US equities (stocks and ETFs)"
 requires-python = ">=3.10"
 dependencies = [
     "pandas>=2.0",

@@ -1,6 +1,7 @@
-# qbt: a small, honest backtester
+# US Equity Backtester
 
-A vectorized backtesting engine for US stocks and ETFs, four example strategies,
+A small, honest backtester for **US equities**: a vectorized engine for US stocks and ETFs
+(Python package `qbt`), four example strategies,
 validation tools, and an HTML tearsheet for each run. It's built to be read and
 learned from, and to make the usual backtest mistakes hard to commit.
 
